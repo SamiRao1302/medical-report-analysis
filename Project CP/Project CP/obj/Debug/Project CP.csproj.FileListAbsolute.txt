@@ -1,0 +1,39 @@
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.exe
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.exe.config
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.AssemblyReference.cache
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form1.resources
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project_CP.Form3.resources
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form4.resources
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form5.resources
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project_CP.Properties.Resources.resources
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.GenerateResource.cache
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.CoreCompileInputs.cache
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.exe
+C:\Users\Malik's\Desktop\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.pdb
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.exe.config
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.exe
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.pdb
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.AssemblyReference.cache
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form1.resources
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project_CP.Form3.resources
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form4.resources
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form5.resources
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project_CP.Properties.Resources.resources
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.GenerateResource.cache
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.CoreCompileInputs.cache
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.exe
+C:\Users\Zohaib Rao\Downloads\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.pdb
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.exe.config
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.exe
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\bin\Debug\Project CP.pdb
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.AssemblyReference.cache
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.exe.config
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form1.resources
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project_CP.Form3.resources
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form4.resources
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\MedicalAnalysisApp.Form5.resources
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project_CP.Properties.Resources.resources
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.GenerateResource.cache
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.csproj.CoreCompileInputs.cache
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.exe
+F:\1st sem\CP PROJECT zip\CP PROJECT\Project CP\Project CP\obj\Debug\Project CP.pdb
